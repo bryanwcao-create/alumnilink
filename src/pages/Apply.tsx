@@ -87,11 +87,11 @@ export default function Apply() {
         <div className="flex items-center justify-center mb-16">
           <StepIndicator current={step} number={1} label="基本信息" />
           <div
-            className={`w-32 h-0.5 mx-4 transition-colors duration-300 ${step >= 2 ? 'bg-[#8B1E3F]' : 'bg-gray-200'}`}>
+            className={`w-32 h-0.5 mx-4 transition-colors duration-300 ${step >= 2 ? 'bg-[#004085]' : 'bg-gray-200'}`}>
           </div>
           <StepIndicator current={step} number={2} label="资源与需求" />
           <div
-            className={`w-32 h-0.5 mx-4 transition-colors duration-300 ${step >= 3 ? 'bg-[#8B1E3F]' : 'bg-gray-200'}`}>
+            className={`w-32 h-0.5 mx-4 transition-colors duration-300 ${step >= 3 ? 'bg-[#004085]' : 'bg-gray-200'}`}>
           </div>
           <StepIndicator current={step} number={3} label="个人介绍" />
         </div>
@@ -117,34 +117,34 @@ export default function Apply() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                   <div className="space-y-3">
                     <label className="block text-sm font-semibold text-gray-700">
-                      姓名 <span className="text-red-500">*</span>
+                      姓名 <span className="text-[#004085]">*</span>
                     </label>
                     <input
                     required
                     type="text"
-                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#8B1E3F] focus:border-[#8B1E3F] focus:bg-white outline-none transition-all"
+                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all"
                     placeholder="您的真实姓名" />
 
                   </div>
                   <div className="space-y-3">
                     <label className="block text-sm font-semibold text-gray-700">
-                      微信 <span className="text-red-500">*</span>
+                      微信 <span className="text-[#004085]">*</span>
                     </label>
                     <input
                     required
                     type="text"
-                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#8B1E3F] focus:border-[#8B1E3F] focus:bg-white outline-none transition-all"
+                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all"
                     placeholder="WeChat ID" />
 
                   </div>
                   <div className="space-y-3 md:col-span-2">
                     <label className="block text-sm font-semibold text-gray-700">
-                      邮箱 <span className="text-red-500">*</span>
+                      邮箱 <span className="text-[#004085]">*</span>
                     </label>
                     <input
                     required
                     type="email"
-                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#8B1E3F] focus:border-[#8B1E3F] focus:bg-white outline-none transition-all"
+                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all"
                     placeholder="your@email.com" />
 
                   </div>
@@ -154,27 +154,27 @@ export default function Apply() {
                     </label>
                     <input
                     type="tel"
-                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#8B1E3F] focus:border-[#8B1E3F] focus:bg-white outline-none transition-all"
+                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all"
                     placeholder="您的手机号" />
 
                   </div>
                   <div className="space-y-3">
                     <label className="block text-sm font-semibold text-gray-700">
-                      学历类型 <span className="text-red-500">*</span>
+                      学历类型 <span className="text-[#004085]">*</span>
                     </label>
-                    <select className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#8B1E3F] focus:border-[#8B1E3F] focus:bg-white outline-none transition-all appearance-none">
+                    <select className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all appearance-none">
                       <option>请选择学历类型...</option>
                       {GRADUATE_TYPES.map((type) => <option key={type}>{type}</option>)}
                     </select>
                   </div>
                   <div className="space-y-3">
                     <label className="block text-sm font-semibold text-gray-700">
-                      毕业年份 <span className="text-red-500">*</span>
+                      毕业年份 <span className="text-[#004085]">*</span>
                     </label>
                     <input
                     required
                     type="text"
-                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#8B1E3F] focus:border-[#8B1E3F] focus:bg-white outline-none transition-all"
+                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all"
                     placeholder="如：2015" />
 
                   </div>
@@ -184,7 +184,7 @@ export default function Apply() {
                     </label>
                     <input
                     type="text"
-                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#8B1E3F] focus:border-[#8B1E3F] focus:bg-white outline-none transition-all"
+                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all"
                     placeholder="如：工商管理" />
 
                   </div>
@@ -194,7 +194,7 @@ export default function Apply() {
                     </label>
                     <input
                     type="text"
-                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#8B1E3F] focus:border-[#8B1E3F] focus:bg-white outline-none transition-all"
+                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all"
                     placeholder="Company Name" />
 
                   </div>
@@ -204,7 +204,7 @@ export default function Apply() {
                     </label>
                     <input
                     type="text"
-                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#8B1E3F] focus:border-[#8B1E3F] focus:bg-white outline-none transition-all"
+                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all"
                     placeholder="您的职位" />
 
                   </div>
@@ -212,7 +212,7 @@ export default function Apply() {
                     <label className="block text-sm font-semibold text-gray-700">
                       所在行业
                     </label>
-                    <select className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#8B1E3F] focus:border-[#8B1E3F] focus:bg-white outline-none transition-all appearance-none">
+                    <select className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all appearance-none">
                       <option>请选择行业...</option>
                       {INDUSTRIES.map((ind) => <option key={ind}>{ind}</option>)}
                     </select>
@@ -223,7 +223,7 @@ export default function Apply() {
                     </label>
                     <input
                     type="text"
-                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#8B1E3F] focus:border-[#8B1E3F] focus:bg-white outline-none transition-all"
+                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all"
                     placeholder="如：上海、北京" />
 
                   </div>
@@ -251,7 +251,7 @@ export default function Apply() {
                     key={tag}
                     type="button"
                     onClick={() => toggleTag(tag, 'resource')}
-                    className={`px-5 py-2.5 rounded-lg text-sm font-medium border transition-all duration-200 ${selectedResources.includes(tag) ? 'bg-red-50 border-[#8B1E3F] text-[#8B1E3F] shadow-sm' : 'bg-white border-gray-200 text-gray-600 hover:border-gray-300 hover:bg-gray-50'}`}>
+                    className={`px-5 py-2.5 rounded-lg text-sm font-medium border transition-all duration-200 ${selectedResources.includes(tag) ? 'bg-[#004085]/10 border-[#004085] text-[#004085] shadow-sm' : 'bg-white border-gray-200 text-gray-600 hover:border-gray-300 hover:bg-gray-50'}`}>
 
                       {tag}
                     </button>
@@ -272,7 +272,7 @@ export default function Apply() {
                     key={tag}
                     type="button"
                     onClick={() => toggleTag(tag, 'need')}
-                    className={`px-5 py-2.5 rounded-lg text-sm font-medium border transition-all duration-200 ${selectedNeeds.includes(tag) ? 'bg-red-50 border-[#8B1E3F] text-[#8B1E3F] shadow-sm' : 'bg-white border-gray-200 text-gray-600 hover:border-gray-300 hover:bg-gray-50'}`}>
+                    className={`px-5 py-2.5 rounded-lg text-sm font-medium border transition-all duration-200 ${selectedNeeds.includes(tag) ? 'bg-[#004085]/10 border-[#004085] text-[#004085] shadow-sm' : 'bg-white border-gray-200 text-gray-600 hover:border-gray-300 hover:bg-gray-50'}`}>
 
                       {tag}
                     </button>
@@ -286,7 +286,7 @@ export default function Apply() {
                   </label>
                   <textarea
                   rows={5}
-                  className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#8B1E3F] focus:border-[#8B1E3F] focus:bg-white outline-none transition-all resize-none"
+                  className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all resize-none"
                   placeholder="例如：我在一家私募基金担任投资经理，专注于科技领域的股权投资。希望通过校友平台认识更多管院校友，尤其是创业或有融资需求的朋友...">
                 </textarea>
                 </div>
@@ -309,17 +309,17 @@ export default function Apply() {
                   </p>
                   <textarea
                   rows={8}
-                  className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#8B1E3F] focus:border-[#8B1E3F] focus:bg-white outline-none transition-all resize-none"
+                  className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all resize-none"
                   placeholder="例如：复旦管院MBA 2015级，现任某互联网公司副总裁。先后在咨询、投资领域积累了丰富经验，欢迎与各位校友交流探讨。">
                 </textarea>
                 </div>
 
-                <div className="flex items-start space-x-4 bg-red-50/50 p-5 rounded-xl border border-red-100">
+                <div className="flex items-start space-x-4 bg-[#004085]/5 p-5 rounded-xl border border-[#004085]/20">
                   <input
                   type="checkbox"
                   id="terms"
                   required
-                  className="mt-1 w-5 h-5 text-[#8B1E3F] rounded border-gray-300 focus:ring-[#8B1E3F] cursor-pointer" />
+                  className="mt-1 w-5 h-5 text-[#004085] rounded border-gray-300 focus:ring-[#004085] cursor-pointer" />
 
                   <label
                   htmlFor="terms"
@@ -328,14 +328,14 @@ export default function Apply() {
                     我已阅读并同意
                     <a
                     href="#"
-                    className="text-[#8B1E3F] hover:underline mx-1 font-medium">
+                    className="text-[#004085] hover:underline mx-1 font-medium">
 
                       校友平台服务条款
                     </a>
                     和
                     <a
                     href="#"
-                    className="text-[#8B1E3F] hover:underline mx-1 font-medium">
+                    className="text-[#004085] hover:underline mx-1 font-medium">
 
                       隐私政策
                     </a>
@@ -362,14 +362,14 @@ export default function Apply() {
               {step < 3 ?
               <button
                 type="submit"
-                className="px-10 py-3 bg-[#8B1E3F] text-white font-medium rounded-lg hover:bg-[#A52A4A] transition-colors inline-flex items-center shadow-md">
+                className="px-10 py-3 bg-[#004085] text-white font-medium rounded-lg hover:bg-[#A52A4A] transition-colors inline-flex items-center shadow-md">
 
                   下一步 <ChevronRight className="w-5 h-5 ml-1" />
                 </button> :
 
               <button
                 type="submit"
-                className="px-10 py-3 bg-[#8B1E3F] text-white font-bold rounded-lg hover:bg-[#A52A4A] transition-colors inline-flex items-center shadow-md">
+                className="px-10 py-3 bg-[#004085] text-white font-bold rounded-lg hover:bg-[#A52A4A] transition-colors inline-flex items-center shadow-md">
 
                   提交认证 Submit
                 </button>
@@ -394,7 +394,7 @@ function StepIndicator({
   return (
     <div className="flex flex-col items-center">
       <div
-        className={`w-10 h-10 rounded-full flex items-center justify-center text-base font-bold transition-all duration-300 ${isActive ? 'bg-[#8B1E3F] text-white shadow-md scale-110' : 'bg-gray-100 text-gray-400 border border-gray-200'}`}>
+        className={`w-10 h-10 rounded-full flex items-center justify-center text-base font-bold transition-all duration-300 ${isActive ? 'bg-[#004085] text-white shadow-md scale-110' : 'bg-gray-100 text-gray-400 border border-gray-200'}`}>
 
         {isCompleted ? <Check className="w-5 h-5" /> : number}
       </div>

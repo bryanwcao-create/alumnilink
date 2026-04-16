@@ -1,72 +1,78 @@
 import React from 'react';
 import Navbar from '../components/Navbar';
-import { MapPin, Eye, Lock } from 'lucide-react';
+import { MapPin, Eye, Lock, Users } from 'lucide-react';
 const INDUSTRIES = [
 '全部行业',
-'餐饮/零售',
-'房产/建筑',
-'IT/互联网',
 '金融/投资',
-'教育/移民',
-'物流/供应链',
+'咨询/顾问',
+'互联网/科技',
+'制造/实业',
+'房地产/建筑',
 '医疗/健康',
-'专业服务',
+'教育/培训',
+'零售/消费',
 '其他'];
 
 const MOCK_DEMANDS = [
 {
   id: 1,
-  title: '寻找澳洲本地具备DA审批经验的建筑设计师',
-  desc: '我们在悉尼有多个中小型住宅开发项目，需要一位熟悉当地Council审批流程，能高效出图并协助拿DA的建筑设计师。',
-  tags: ['房产/建筑', '找服务'],
-  location: 'Sydney',
+  title: '某头部VC寻找优质早期项目',
+  desc: '知名风险投资机构，专注A轮及之前的早期投资，重点关注消费、医疗、企业服务赛道。寻求有潜力的创业项目。',
+  tags: ['金融投资', '找项目'],
+  location: '全国',
   views: 128,
-  locked: true
+  locked: true,
+  author: 'MBA 2010级'
 },
 {
   id: 2,
-  title: '国内知名连锁餐饮品牌出海，寻找澳洲联营伙伴',
-  desc: '国内头部茶饮品牌，计划年内在悉尼、墨尔本开设首批直营店。寻找在本地有丰富选址经验和运营团队的伙伴合作。',
-  tags: ['餐饮/零售', '找合伙人'],
-  location: 'Australia',
+  title: '上市公司寻觅并购标的',
+  desc: 'A股上市公司，寻找消费、医疗领域的并购标的。要求营收规模5000万-5亿，净利润为正，有一定增长潜力。',
+  tags: ['金融投资', '找项目'],
+  location: '全国',
   views: 456,
-  locked: true
+  locked: true,
+  author: 'EMBA 2008级'
 },
 {
   id: 3,
-  title: '电商卖家寻找靠谱的海外仓及尾程派送资源',
-  desc: '主营大件家居类目，每月约20条高柜到港。需要悉尼和墨尔本的海外仓提供拆柜、仓储及一件代发服务。',
-  tags: ['物流/供应链', '找供应商'],
-  location: 'Sydney/Melbourne',
+  title: '创业者寻找技术合伙人',
+  desc: '连续创业者，有丰富行业资源和人脉。现寻找有技术背景的合伙人，共同开拓企业服务SaaS赛道。',
+  tags: ['创业', '找合伙人'],
+  location: '上海',
   views: 312,
-  locked: true
+  locked: false,
+  author: 'MBA 2016级'
 },
 {
   id: 4,
-  title: '寻求澳洲本地KOL/网红合作进行产品推广',
-  desc: '新上市的智能家电产品，希望对接澳洲本地生活方式、科技数码类的KOL进行评测和带货合作。',
-  tags: ['IT/互联网', '找渠道'],
-  location: 'Australia',
+  title: '知名咨询公司招聘项目经理',
+  desc: '国际顶级咨询公司招聘项目经理，要求5年以上咨询经验，擅长战略规划或数字化咨询。',
+  tags: ['招聘', '找员工'],
+  location: '上海/北京',
   views: 275,
-  locked: true
+  locked: false,
+  author: 'HR校友'
 },
 {
   id: 5,
-  title: '高净值客户寻求稳健的固收类理财产品',
-  desc: '手头有闲置资金，希望寻找澳洲本地合规、收益稳定的固定收益类投资项目或基金，谢绝高风险投资。',
-  tags: ['金融/投资', '找项目'],
-  location: 'Australia',
+  title: '寻找企业服务领域创业导师',
+  desc: '早期创业项目，希望找有丰富企业服务经验的前辈担任创业导师，提供战略指导和资源对接。',
+  tags: ['创业', '找导师'],
+  location: '全国',
   views: 198,
-  locked: true
+  locked: false,
+  author: '本科 2019级'
 },
 {
   id: 6,
-  title: '医疗器械进口商寻找公立/私立医院采购渠道',
-  desc: '独家代理多款欧美先进医疗器械，已获TGA认证。希望对接澳洲各大医院的采购负责人或医疗设备经销商。',
-  tags: ['医疗/健康', '找客户'],
-  location: 'Australia',
+  title: '制造业企业寻求数字化转型服务商',
+  desc: '传统制造业企业，年营收10亿+，计划进行数字化转型。寻找有制造业数字化经验的IT服务商合作。',
+  tags: ['制造', '找服务'],
+  location: '长三角',
   views: 89,
-  locked: true
+  locked: true,
+  author: 'EMBA 2013级'
 }];
 
 export default function Demands() {
@@ -78,15 +84,15 @@ export default function Demands() {
         <div className="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div>
             <p className="text-xs font-bold tracking-widest text-gray-500 uppercase mb-2">
-              Demand Matching
+              Alumni Needs
             </p>
-            <h1 className="text-4xl font-bold text-gray-900 mb-4">需求对接</h1>
+            <h1 className="text-4xl font-bold text-gray-900 mb-4">资源对接</h1>
             <p className="text-sm text-gray-500 max-w-2xl">
-              这里汇聚了全澳华人老板的真实需求。找资金、找项目、找合伙人、找渠道...
-              在这里，你的每一个需求都有可能成为促成合作的契机。
+              这里汇聚了复旦管院校友的真实需求。找资金、找项目、找合伙人、找员工...
+              在这里，你的每一个需求都可能促成校友间的合作。
             </p>
           </div>
-          <button className="px-6 py-2.5 bg-yellow-500 text-[#131E29] font-medium rounded-md hover:bg-yellow-400 transition-colors whitespace-nowrap">
+          <button className="px-6 py-2.5 bg-[#004085] text-white font-medium rounded-md hover:bg-[#A52A4A] transition-colors whitespace-nowrap">
             发布我的需求
           </button>
         </div>
@@ -96,11 +102,11 @@ export default function Demands() {
             {INDUSTRIES.map((ind, idx) =>
             <button
               key={idx}
-              className={`px-4 py-2 rounded-full text-sm transition-colors ${idx === 0 ? 'bg-[#131E29] text-white font-medium' : 'bg-white border border-gray-200 text-gray-600 hover:border-gray-400'}`}>
-              
-                {ind}
-              </button>
-            )}
+              className={`px-4 py-2 rounded-full text-sm transition-colors ${idx === 0 ? 'bg-[#004085] text-white font-medium' : 'bg-white border border-gray-200 text-gray-600 hover:border-gray-400'}`}>
+
+              {ind}
+            </button>
+          )}
           </div>
         </div>
 
@@ -109,43 +115,46 @@ export default function Demands() {
           <div
             key={demand.id}
             className="bg-white rounded-xl border border-gray-200 p-6 hover:shadow-lg transition-shadow flex flex-col h-full">
-            
-              <div className="flex-grow">
-                <div className="flex gap-2 mb-3">
-                  {demand.tags.map((tag, i) =>
+
+            <div className="flex-grow">
+              <div className="flex gap-2 mb-3">
+                {demand.tags.map((tag, i) =>
                 <span
                   key={i}
-                  className="px-2 py-1 bg-blue-50 text-blue-600 text-xs rounded-md border border-blue-100">
-                  
-                      {tag}
-                    </span>
-                )}
-                </div>
-                <h3 className="text-lg font-bold text-gray-900 mb-2 line-clamp-2">
-                  {demand.title}
-                </h3>
-                <p className="text-sm text-gray-500 line-clamp-3 mb-4">
-                  {demand.desc}
-                </p>
-              </div>
+                  className="px-2 py-1 bg-[#004085]/10 text-[#004085] text-xs rounded-md border border-[#004085]/20">
 
-              <div className="pt-4 border-t border-gray-100 flex items-center justify-between mt-auto">
-                <div className="flex items-center space-x-4 text-xs text-gray-400">
-                  <span className="flex items-center">
-                    <MapPin className="w-3 h-3 mr-1" /> {demand.location}
-                  </span>
-                  <span className="flex items-center">
-                    <Eye className="w-3 h-3 mr-1" /> {demand.views}
-                  </span>
-                </div>
-                {demand.locked &&
-              <button className="flex items-center text-xs text-yellow-600 font-medium bg-yellow-50 px-3 py-1.5 rounded-md hover:bg-yellow-100 transition-colors">
-                    <Lock className="w-3 h-3 mr-1" /> 会员可见
-                  </button>
-              }
+                  {tag}
+                </span>
+              )}
               </div>
+              <h3 className="text-lg font-bold text-gray-900 mb-2 line-clamp-2">
+                {demand.title}
+              </h3>
+              <p className="text-sm text-gray-500 line-clamp-3 mb-4">
+                {demand.desc}
+              </p>
             </div>
-          )}
+
+            <div className="pt-4 border-t border-gray-100 flex items-center justify-between mt-auto">
+              <div className="flex items-center space-x-4 text-xs text-gray-400">
+                <span className="flex items-center">
+                  <Users className="w-3 h-3 mr-1" /> {demand.author}
+                </span>
+                <span className="flex items-center">
+                  <Eye className="w-3 h-3 mr-1" /> {demand.views}
+                </span>
+              </div>
+              {demand.locked ?
+              <button className="flex items-center text-xs text-[#004085] font-medium bg-[#004085]/10 px-3 py-1.5 rounded-md hover:bg-[#004085]/20 transition-colors">
+                  <Lock className="w-3 h-3 mr-1" /> 认证可见
+                </button> :
+              <button className="flex items-center text-xs text-[#004085] font-medium bg-[#004085]/10 px-3 py-1.5 rounded-md hover:bg-[#004085]/20 transition-colors">
+                  联系TA
+                </button>
+              }
+            </div>
+          </div>
+        )}
         </div>
 
         <div className="mt-12 text-center">

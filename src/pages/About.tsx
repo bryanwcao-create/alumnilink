@@ -30,28 +30,28 @@ export default function About() {
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 my-12">
             <div className="text-center p-6 bg-gray-50 rounded-xl">
-              <GraduationCap className="w-10 h-10 text-[#8B1E3F] mx-auto mb-3" />
+              <GraduationCap className="w-10 h-10 text-[#004085] mx-auto mb-3" />
               <div className="text-2xl font-bold text-gray-900">1917</div>
               <div className="text-sm text-gray-500">创院历史</div>
             </div>
             <div className="text-center p-6 bg-gray-50 rounded-xl">
-              <Users className="w-10 h-10 text-[#8B1E3F] mx-auto mb-3" />
+              <Users className="w-10 h-10 text-[#004085] mx-auto mb-3" />
               <div className="text-2xl font-bold text-gray-900">10万+</div>
               <div className="text-sm text-gray-500">校友会员</div>
             </div>
             <div className="text-center p-6 bg-gray-50 rounded-xl">
-              <Globe className="w-10 h-10 text-[#8B1E3F] mx-auto mb-3" />
+              <Globe className="w-10 h-10 text-[#004085] mx-auto mb-3" />
               <div className="text-2xl font-bold text-gray-900">30+</div>
               <div className="text-sm text-gray-500">全球城市</div>
             </div>
             <div className="text-center p-6 bg-gray-50 rounded-xl">
-              <Award className="w-10 h-10 text-[#8B1E3F] mx-auto mb-3" />
+              <Award className="w-10 h-10 text-[#004085] mx-auto mb-3" />
               <div className="text-2xl font-bold text-gray-900">顶尖</div>
               <div className="text-sm text-gray-500">商学院排名</div>
             </div>
           </div>
 
-          <blockquote className="border-l-4 border-red-500 pl-6 py-2 my-8 bg-red-50 italic text-gray-700">
+          <blockquote className="border-l-4 border-[#E86B25] pl-6 py-2 my-8 bg-[#E86B25]/5 italic text-gray-700">
             "这里的每一位校友，都承载着'博学而笃志，切问而近思'的校训精神。我们希望通过校友平台，
             让这种精神代代相传，让每一位管院人都能找到属于自己的归属。"
           </blockquote>

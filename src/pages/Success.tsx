@@ -5,8 +5,8 @@ export default function Success() {
   return (
     <div className="min-h-screen bg-gray-50 flex flex-col items-center justify-center p-4 font-sans">
       <div className="bg-white p-10 rounded-2xl shadow-sm border border-gray-100 max-w-md w-full text-center animate-in zoom-in-95 duration-500">
-        <div className="w-20 h-20 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
-          <CheckCircle className="w-10 h-10 text-red-600" />
+        <div className="w-20 h-20 bg-[#004085]/10 rounded-full flex items-center justify-center mx-auto mb-6">
+          <CheckCircle className="w-10 h-10 text-[#004085]" />
         </div>
 
         <h1 className="text-2xl font-bold text-gray-900 mb-2">认证申请已提交</h1>
@@ -37,7 +37,7 @@ export default function Success() {
 
         <Link
           to="/"
-          className="block w-full py-3 px-4 bg-[#8B1E3F] hover:bg-[#A52A4A] text-white font-medium rounded-md transition-colors">
+          className="block w-full py-3 px-4 bg-[#004085] hover:bg-[#A52A4A] text-white font-medium rounded-md transition-colors">
 
           返回首页
         </Link>
