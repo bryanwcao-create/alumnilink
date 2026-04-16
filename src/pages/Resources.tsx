@@ -77,18 +77,18 @@ export default function Resources() {
     <div className="min-h-screen bg-gray-50 font-sans text-gray-900">
       <Navbar theme="light" />
 
-      <main className="max-w-7xl mx-auto px-8 py-12">
-        <div className="mb-12">
+      <main className="max-w-7xl mx-auto px-4 md:px-8 py-8 md:py-12">
+        <div className="mb-8 md:mb-12">
           <p className="text-xs font-bold tracking-widest text-gray-500 uppercase mb-2">
             Alumni Opportunities
           </p>
-          <h1 className="text-4xl font-bold text-gray-900 mb-8">校友动态</h1>
+          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6 md:mb-8">校友动态</h1>
 
-          <div className="flex flex-wrap gap-3">
+          <div className="flex flex-wrap gap-2 md:gap-3">
             {CATEGORIES.map((cat, idx) =>
             <button
               key={idx}
-              className={`px-4 py-2 rounded-md text-sm transition-colors ${idx === 0 ? 'bg-[#004085] text-white font-medium' : 'bg-white border border-gray-200 text-gray-600 hover:border-[#004085] hover:text-[#004085]'}`}>
+              className={`px-3 md:px-4 py-2 rounded-md text-sm transition-colors ${idx === 0 ? 'bg-[#004085] text-white font-medium' : 'bg-white border border-gray-200 text-gray-600 hover:border-[#004085] hover:text-[#004085]'}`}>
 
               {cat}
             </button>
@@ -96,11 +96,11 @@ export default function Resources() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
           {MOCK_PROJECTS.map((project) =>
           <div
             key={project.id}
-            className="bg-white rounded-xl border border-gray-200 p-6 hover:shadow-lg transition-shadow flex flex-col h-full">
+            className="bg-white rounded-xl border border-gray-200 p-4 md:p-6 hover:shadow-lg transition-shadow flex flex-col h-full">
 
             <div className="flex-grow">
               <div className="flex gap-2 mb-3">

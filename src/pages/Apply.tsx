@@ -66,38 +66,38 @@ export default function Apply() {
     navigate('/success');
   };
   return (
-    <div className="min-h-screen bg-gray-50 font-sans text-gray-900 pb-20">
+    <div className="min-h-screen bg-gray-50 font-sans text-gray-900 pb-12 md:pb-20">
       {/* Header */}
-      <header className="bg-white border-b border-gray-200 py-10 text-center">
+      <header className="bg-white border-b border-gray-200 py-8 md:py-10 text-center px-4">
         <p className="text-sm font-bold tracking-[0.2em] text-gray-400 uppercase mb-3">
           Alumni Registration
         </p>
-        <h1 className="text-4xl font-extrabold text-gray-900 tracking-tight">
+        <h1 className="text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight">
           校友认证申请
         </h1>
-        <p className="text-base text-gray-500 mt-4 max-w-lg mx-auto leading-relaxed">
+        <p className="text-base text-gray-500 mt-4 max-w-lg mx-auto leading-relaxed px-4">
           填写以下信息完成校友认证，解锁更多校友服务和资源。
           <br />
           请填写真实的校友信息，以便我们为您匹配合适的校友资源。
         </p>
       </header>
 
-      <main className="max-w-3xl mx-auto px-4 mt-12">
+      <main className="max-w-3xl mx-auto px-4 mt-8 md:mt-12">
         {/* Progress Indicator */}
-        <div className="flex items-center justify-center mb-16">
+        <div className="flex items-center justify-center mb-8 md:mb-16">
           <StepIndicator current={step} number={1} label="基本信息" />
           <div
-            className={`w-32 h-0.5 mx-4 transition-colors duration-300 ${step >= 2 ? 'bg-[#004085]' : 'bg-gray-200'}`}>
+            className={`w-16 md:w-32 h-0.5 mx-2 md:mx-4 transition-colors duration-300 ${step >= 2 ? 'bg-[#004085]' : 'bg-gray-200'}`}>
           </div>
           <StepIndicator current={step} number={2} label="资源与需求" />
           <div
-            className={`w-32 h-0.5 mx-4 transition-colors duration-300 ${step >= 3 ? 'bg-[#004085]' : 'bg-gray-200'}`}>
+            className={`w-16 md:w-32 h-0.5 mx-2 md:mx-4 transition-colors duration-300 ${step >= 3 ? 'bg-[#004085]' : 'bg-gray-200'}`}>
           </div>
           <StepIndicator current={step} number={3} label="个人介绍" />
         </div>
 
         {/* Form Container */}
-        <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-10">
+        <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 md:p-10">
           <form
             onSubmit={
             step === 3 ?
@@ -110,11 +110,11 @@ export default function Apply() {
 
             {/* Step 1: Basic Info */}
             {step === 1 &&
-            <div className="space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-500">
-                <h2 className="text-2xl font-bold border-b border-gray-100 pb-4 mb-8 text-gray-800">
+            <div className="space-y-6 md:space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-500">
+                <h2 className="text-xl md:text-2xl font-bold border-b border-gray-100 pb-3 md:pb-4 mb-6 md:mb-8 text-gray-800">
                   基本信息
                 </h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8">
                   <div className="space-y-3">
                     <label className="block text-sm font-semibold text-gray-700">
                       姓名 <span className="text-[#004085]">*</span>

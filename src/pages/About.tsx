@@ -6,11 +6,11 @@ export default function About() {
     <div className="min-h-screen bg-white font-sans text-gray-900">
       <Navbar theme="light" />
 
-      <main className="max-w-3xl mx-auto px-8 py-20">
+      <main className="max-w-3xl mx-auto px-4 md:px-8 py-12 md:py-20">
         <p className="text-xs font-bold tracking-widest text-gray-500 uppercase mb-4 text-center">
           About
         </p>
-        <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-12 text-center leading-tight">
+        <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8 md:mb-12 text-center leading-tight">
           百年学府，商学重镇
           <br />
           复旦管院，与你同行
@@ -28,7 +28,7 @@ export default function About() {
             校友们遍布全球各地，在各行各业发挥着重要作用。
           </p>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 my-12">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6 my-8 md:my-12">
             <div className="text-center p-6 bg-gray-50 rounded-xl">
               <GraduationCap className="w-10 h-10 text-[#004085] mx-auto mb-3" />
               <div className="text-2xl font-bold text-gray-900">1917</div>

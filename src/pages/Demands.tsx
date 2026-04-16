@@ -80,19 +80,19 @@ export default function Demands() {
     <div className="min-h-screen bg-gray-50 font-sans text-gray-900">
       <Navbar theme="light" />
 
-      <main className="max-w-7xl mx-auto px-8 py-12">
-        <div className="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+      <main className="max-w-7xl mx-auto px-4 md:px-8 py-8 md:py-12">
+        <div className="mb-8 md:mb-12 flex flex-col md:flex-row md:items-end justify-between gap-4 md:gap-6">
           <div>
             <p className="text-xs font-bold tracking-widest text-gray-500 uppercase mb-2">
               Alumni Needs
             </p>
-            <h1 className="text-4xl font-bold text-gray-900 mb-4">资源对接</h1>
+            <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3 md:mb-4">资源对接</h1>
             <p className="text-sm text-gray-500 max-w-2xl">
               这里汇聚了复旦管院校友的真实需求。找资金、找项目、找合伙人、找员工...
               在这里，你的每一个需求都可能促成校友间的合作。
             </p>
           </div>
-          <button className="px-6 py-2.5 bg-[#004085] text-white font-medium rounded-md hover:bg-[#A52A4A] transition-colors whitespace-nowrap">
+          <button className="px-6 py-2.5 bg-[#004085] text-white font-medium rounded-md hover:bg-[#003366] transition-colors whitespace-nowrap self-start">
             发布我的需求
           </button>
         </div>
