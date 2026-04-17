@@ -23,11 +23,11 @@ export default function Home() {
         <div className="space-y-6 md:space-y-8">
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-gray-100 border border-gray-200 text-sm text-gray-600">
             <span className="w-2 h-2 rounded-full bg-[#E86B25]"></span>
-            <span>复旦大学管理学院官方平台</span>
+            <span>X商学院官方平台</span>
           </div>
 
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight text-gray-900">
-            复旦管院
+            X商学院
             <br />
             <span className="text-[#004085]">校友之家</span>
           </h1>
@@ -35,7 +35,7 @@ export default function Home() {
           <div className="space-y-4 text-base md:text-lg text-gray-600 max-w-lg">
             <p>连接你我，共创未来</p>
             <p>
-              30秒填表，即可浏览复旦管院校友资源。直接看到联系方式，精准匹配，发起合作。
+              30秒填表，即可浏览X商学院校友资源。直接看到联系方式，精准匹配，发起合作。
             </p>
           </div>
 
@@ -85,7 +85,7 @@ export default function Home() {
                     </span>
                   </div>
                   <p className="text-gray-600 text-sm md:text-[15px] leading-relaxed line-clamp-2 md:line-clamp-none">
-                    "复旦管院的学习经历让我受益终身。现在希望通过校友平台，
+                    "X商学院的学习经历让我受益终身。现在希望通过校友平台，
                     与更多学弟学妹们建立联系，共同探讨商业发展机会。"
                   </p>
                 </div>
@@ -174,7 +174,7 @@ export default function Home() {
                 加入校友群
               </h3>
               <p className="text-sm text-gray-500 mb-6 md:mb-8">
-                扫码添加校友小助手微信，拉您进入复旦管院校友大家庭，
+                扫码添加校友小助手微信，拉您进入X商学院校友大家庭，
                 先人一步结识优质伙伴。
               </p>
 

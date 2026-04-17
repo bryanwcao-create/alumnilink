@@ -42,7 +42,7 @@ export default function Navbar({ theme = 'dark' }: NavbarProps) {
           F
         </div>
         <span className={isDark ? 'text-white' : 'text-gray-900'}>
-          复旦管院
+          X商学院
         </span>
       </Link>
 

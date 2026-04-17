@@ -310,7 +310,7 @@ export default function Apply() {
                   <textarea
                   rows={8}
                   className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#004085] focus:border-[#004085] focus:bg-white outline-none transition-all resize-none"
-                  placeholder="例如：复旦管院MBA 2015级，现任某互联网公司副总裁。先后在咨询、投资领域积累了丰富经验，欢迎与各位校友交流探讨。">
+                  placeholder="例如：X商学院MBA 2015级，现任某互联网公司副总裁。先后在咨询、投资领域积累了丰富经验，欢迎与各位校友交流探讨。">
                 </textarea>
                 </div>
 

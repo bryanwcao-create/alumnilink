@@ -88,7 +88,7 @@ export default function Demands() {
             </p>
             <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3 md:mb-4">资源对接</h1>
             <p className="text-sm text-gray-500 max-w-2xl">
-              这里汇聚了复旦管院校友的真实需求。找资金、找项目、找合伙人、找员工...
+              这里汇聚了X商学院校友的真实需求。找资金、找项目、找合伙人、找员工...
               在这里，你的每一个需求都可能促成校友间的合作。
             </p>
           </div>

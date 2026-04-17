@@ -13,12 +13,12 @@ export default function About() {
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8 md:mb-12 text-center leading-tight">
           百年学府，商学重镇
           <br />
-          复旦管院，与你同行
+          X商学院，与你同行
         </h1>
 
         <div className="prose prose-lg prose-gray mx-auto">
           <p className="text-gray-600 leading-relaxed mb-6">
-            复旦大学管理学院自<span className="font-semibold">1917年</span>创设商科以来，已走过百余年历程。
+            X商学院自<span className="font-semibold">1917年</span>创设商科以来，已走过百余年历程。
             作为中国顶尖商学院之一，我们始终致力于培养具有国际视野、创新精神和领导力的商业人才。
           </p>
 
@@ -57,7 +57,7 @@ export default function About() {
           </blockquote>
 
           <p className="text-gray-600 leading-relaxed mb-6">
-            复旦管院校友中心平台旨在为广大校友提供：
+            X商学院校友中心平台旨在为广大校友提供：
           </p>
 
           <ul className="list-disc pl-6 text-gray-600 leading-relaxed space-y-2 mb-6">
@@ -73,12 +73,12 @@ export default function About() {
             <p className="text-gray-600 leading-relaxed">
               搭建校友之间、校友与学院之间的沟通桥梁，
               打造资源共享、合作共赢的校友生态圈。
-              无论你身在何处，复旦管院永远是你的坚实后盾。
+              无论你身在何处，X商学院永远是你的坚实后盾。
             </p>
           </div>
 
           <p className="text-center text-gray-500 mt-12">
-            —— 复旦大学管理学院校友中心
+            —— X商学院校友中心
           </p>
         </div>
       </main>
