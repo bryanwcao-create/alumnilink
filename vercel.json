@@ -29,6 +29,10 @@
   ],
   "rewrites": [
     {
+      "source": "/opportunitytest/",
+      "destination": "https://oc-smart-practice.vercel.app/"
+    },
+    {
       "source": "/opportunitytest/:path*",
       "destination": "https://oc-smart-practice.vercel.app/:path*"
     }
