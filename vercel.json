@@ -2,38 +2,58 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/opportunityclass",
+      "destination": "/opportunityclass/",
+      "permanent": true
+    },
+    {
       "source": "/opportunitytest",
-      "destination": "/opportunitytest/",
+      "destination": "/opportunityclass/",
+      "permanent": true
+    },
+    {
+      "source": "/opportunitytest/:path*",
+      "destination": "/opportunityclass/:path*",
       "permanent": true
     },
     {
       "source": "/opporunitytest",
-      "destination": "/opportunitytest/",
+      "destination": "/opportunityclass/",
       "permanent": true
     },
     {
       "source": "/opporunitytest/:path*",
-      "destination": "/opportunitytest/:path*",
+      "destination": "/opportunityclass/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/opporunityclass",
+      "destination": "/opportunityclass/",
+      "permanent": true
+    },
+    {
+      "source": "/opporunityclass/:path*",
+      "destination": "/opportunityclass/:path*",
       "permanent": true
     },
     {
       "source": "/octest",
-      "destination": "/opportunitytest/",
+      "destination": "/opportunityclass/",
       "permanent": true
     },
     {
       "source": "/octest/:path*",
-      "destination": "/opportunitytest/:path*",
+      "destination": "/opportunityclass/:path*",
       "permanent": true
     }
   ],
   "rewrites": [
     {
-      "source": "/opportunitytest/",
+      "source": "/opportunityclass/",
       "destination": "https://oc-smart-practice.vercel.app/"
     },
     {
-      "source": "/opportunitytest/:path*",
+      "source": "/opportunityclass/:path*",
       "destination": "https://oc-smart-practice.vercel.app/:path*"
     }
   ]
