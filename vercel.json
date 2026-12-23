@@ -1,0 +1,36 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/opportunitytest",
+      "destination": "/opportunitytest/",
+      "permanent": true
+    },
+    {
+      "source": "/opporunitytest",
+      "destination": "/opportunitytest/",
+      "permanent": true
+    },
+    {
+      "source": "/opporunitytest/:path*",
+      "destination": "/opportunitytest/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/octest",
+      "destination": "/opportunitytest/",
+      "permanent": true
+    },
+    {
+      "source": "/octest/:path*",
+      "destination": "/opportunitytest/:path*",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/opportunitytest/:path*",
+      "destination": "https://oc-smart-practice.vercel.app/:path*"
+    }
+  ]
+}
